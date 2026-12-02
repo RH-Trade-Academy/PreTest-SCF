@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Test SCF | RH Trade Academy</title>
+<meta name="description" content="Pre-Test Kursus Supply Chain Financing (SCF) — 10 soal pilihan ganda, 30 menit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A1A'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='800' text-anchor='middle' fill='%239A9A9A' font-family='Arial'%3ERH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1A1A1A; --navy-2:#333333; --blue:#5F5F5F; --gold:#9A9A9A; --gold-d:#5F5F5F;
+  --bg:#FFFFFF; --card:#fff; --ink:#222222; --muted:#5F5F5F; --line:#E3E3E3;
+  --ok:#157F4B; --ok-bg:#E7F5EE; --bad:#B42318; --bad-bg:#FDECEA; --flag:#E8A317;
+  --r:14px; --shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:"Bai Jamjuree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em;letter-spacing:-.01em}
+.muted{color:var(--muted)} .small{font-size:.85rem}
+.anchor{display:block;position:relative;top:-90px;visibility:hidden}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.logo{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--navy);color:var(--gold);font-weight:800;letter-spacing:.5px}
+.logo-img{height:46px;width:auto;max-width:140px;object-fit:contain;display:block}
+.brand-t{display:flex;flex-direction:column;line-height:1.15}
+.brand-t strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:700} .brand-t small{color:var(--muted);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:22px}
+.nav-links a:not(.btn){color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+.nav-links a:not(.btn):hover{color:var(--blue)}
+
+/* buttons */
+.btn{font:inherit;font-weight:700;border:1.5px solid transparent;border-radius:10px;padding:.8rem 1.25rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,input:focus-visible,.opt:focus-within,.qbtn:focus-visible{outline:3px solid rgba(95,95,95,.35);outline-offset:2px}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:#B0B0B0}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}.btn-ghost:hover{border-color:var(--navy)}
+.btn-link{background:none;color:var(--blue);padding:.6rem}
+.btn-sm{padding:.55rem 1rem;font-size:.88rem}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:24px}
+.chip{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.35rem .8rem;border-radius:99px;background:rgba(95,95,95,.12);color:var(--gold-d)}
+.chip-navy{background:var(--navy);color:#fff;letter-spacing:.03em;text-transform:none}
+.chip-gold{background:var(--gold);color:var(--navy)}
+
+/* hero */
+.hero{background:#fff;color:var(--ink);padding:64px 0 72px;border-bottom:1px solid var(--line)}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero .chip{background:rgba(95,95,95,.12);color:#5F5F5F}
+.hero h1{font-size:clamp(2rem,4.2vw,3.2rem);margin:18px 0 14px;font-weight:800}
+.hero h1 em{font-style:normal;color:#5F5F5F}
+.lead{font-size:1.08rem;color:var(--muted);max-width:56ch}
+.stats{display:flex;gap:32px;margin-top:32px;flex-wrap:wrap}
+.stats b{display:block;font-size:2rem;color:var(--navy);line-height:1}
+.stats span{font-size:.82rem;color:var(--muted)}
+.form-card{color:var(--ink);padding:28px}
+.form-card h2{font-size:1.35rem;margin-bottom:.2em}
+.form-card label{display:block;font-weight:600;font-size:.88rem;margin-top:16px}
+input[type=text],input[type=date]{width:100%;margin-top:6px;font:inherit;padding:.75rem .9rem;border:1.5px solid var(--line);border-radius:10px;background:#FAFAFA;color:var(--ink)}
+input:focus{border-color:var(--blue);background:#fff;outline:none}
+.form-card .btn-block{margin-top:20px}.form-card .btn-link{margin-top:4px}
+.err{color:var(--bad);font-size:.88rem;margin:12px 0 0;font-weight:600}
+
+.section{padding:56px 0 72px}
+.sec-title{font-size:1.6rem;margin-bottom:20px;position:relative;padding-left:16px}
+.sec-title::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:5px;border-radius:4px;background:var(--gold)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tip .ico{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--navy);color:var(--gold);font-weight:800;margin-bottom:14px}
+.tip h3{font-size:1.05rem}.tip p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* exam */
+.exam{padding:28px 0 64px}
+.exam-top{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:16px}
+.who{display:flex;flex-direction:column;line-height:1.3}.who .muted{font-size:.85rem}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.6rem;color:var(--navy);background:#EEEEEE;padding:.3rem 1rem;border-radius:10px;min-width:104px;text-align:center}
+.timer.warn{background:var(--bad-bg);color:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.progress{height:6px;background:#DDDDDD;border-radius:9px;margin:14px 0 20px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),#BDBDBD);transition:width .3s}
+.exam-grid{display:grid;grid-template-columns:1fr 280px;gap:20px;align-items:start}
+.q-card{padding:28px}
+.q-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;flex-wrap:wrap}
+.flag{font:inherit;font-size:.82rem;font-weight:600;background:none;border:1.5px solid var(--line);border-radius:99px;padding:.35rem .8rem;cursor:pointer;color:var(--muted)}
+.flag[aria-pressed=true]{background:#FFF6E0;border-color:var(--flag);color:#8A5A00}
+.q-text{font-size:1.28rem;font-weight:700;margin-bottom:22px}
+.opts{display:grid;gap:12px}
+.opt{display:flex;gap:14px;align-items:flex-start;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s,transform .15s}
+.opt:hover{border-color:var(--blue);background:#F7F7F7}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .k{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#EEEEEE;color:var(--navy);font-weight:800;text-transform:uppercase}
+.opt.sel{border-color:var(--navy);background:#F2F2F2;box-shadow:inset 0 0 0 1px var(--navy)}
+.opt.sel .k{background:var(--navy);color:var(--gold)}
+.q-nav{display:flex;gap:12px;margin-top:26px;justify-content:space-between;flex-wrap:wrap}
+.q-nav .btn-gold{margin-left:auto}
+.hint{font-size:.8rem;margin:18px 0 0}
+kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 .4em;font:inherit;font-size:.85em}
+.nav-card{position:sticky;top:88px}.nav-card h3{font-size:1rem}
+.qgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.qbtn{font:inherit;font-weight:700;aspect-ratio:1;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--muted)}
+.qbtn.ans{background:var(--navy);border-color:var(--navy);color:#fff}
+.qbtn.flg{box-shadow:0 0 0 2.5px var(--flag)}
+.qbtn.cur{outline:3px solid rgba(154,154,154,.7);outline-offset:1px}
+.legend{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem}
+.legend li{display:flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:4px;border:1.5px solid var(--line);display:inline-block}
+.d-ans{background:var(--navy);border-color:var(--navy)}.d-flag{border-color:var(--flag);box-shadow:0 0 0 1.5px var(--flag)}
+#answeredCount{font-size:.85rem;margin:14px 0 0}
+
+/* result */
+.result{padding:36px 0 64px}
+.res-head{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;padding:32px}
+.ring{--p:0;width:168px;height:168px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) calc(var(--p)*1%),#E6E6E6 0)}
+.ring>div{width:136px;height:136px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring b{font-size:2.8rem;line-height:1;color:var(--navy)}.ring span{color:var(--muted);font-weight:600;font-size:.9rem}
+.res-copy h2{margin:12px 0 4px;font-size:1.6rem}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+#reviewWrap{margin-top:36px}
+.rev{margin-bottom:16px;padding:22px 24px}
+.rev-h{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.rev h3{font-size:1.02rem;margin:0}
+.badge{flex:none;font-size:.74rem;font-weight:800;padding:.3rem .7rem;border-radius:99px;text-transform:uppercase;letter-spacing:.05em}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}.badge.no{background:var(--bad-bg);color:var(--bad)}.badge.skip{background:#EEEEEE;color:var(--muted)}
+.rev ul{list-style:none;padding:0;margin:14px 0}
+.rev li{padding:9px 12px;border-radius:9px;border:1px solid var(--line);margin-bottom:7px;font-size:.94rem;display:flex;gap:10px}
+.rev li b{text-transform:uppercase;color:var(--navy)}
+.rev li.correct{background:var(--ok-bg);border-color:#BDE3CD}
+.rev li.wrong{background:var(--bad-bg);border-color:#F3BDB7}
+.rev li em{margin-left:auto;font-style:normal;font-size:.78rem;font-weight:700;white-space:nowrap}
+.why{background:#F5F5F5;border-left:4px solid var(--gold);padding:12px 16px;border-radius:0 10px 10px 0;font-size:.92rem;margin:0}
+.why small{display:block;color:var(--muted);margin-top:4px}
+
+.foot{background:#fff;color:var(--muted);border-top:1px solid var(--line);font-size:.88rem;padding:22px 0}
+.foot .muted{color:var(--muted)}
+.foot-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:grid;place-items:center;z-index:50;padding:16px}
+.modal-box{max-width:440px;width:100%}.modal-act{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+
+@media (max-width:900px){
+  .hero-in,.exam-grid,.grid3{grid-template-columns:1fr}
+  .nav-card{position:static}
+  .qgrid{grid-template-columns:repeat(10,1fr)}
+  .res-head{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .res-actions{justify-content:center}
+  .hero{padding:44px 0 52px}
+}
+@media (max-width:520px){
+  .brand-t small,.nav-links a:not(.btn){display:none}
+  .q-card{padding:20px}.q-text{font-size:1.12rem}
+  .q-nav .btn{flex:1}
+  .qgrid{grid-template-columns:repeat(5,1fr)}
+  .rev-h{flex-direction:column}
+}
+@media (hover:none){.no-touch{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{
+  .no-print,.nav,.foot{display:none!important}
+  body{background:#fff}.card{box-shadow:none}
+  .rev{break-inside:avoid}.ring{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .badge,.rev li,.why,.chip{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="RH Trade Academy">
+      <img class="logo-img" src="https://github.com/RH-Trade-Academy/LOGO-RH-Trade-Academy/blob/main/logo%20RH%20Trade%20Academy.jpeg?raw=true" alt="Logo RH Trade Academy" height="46">
+      <span class="brand-t"><strong>RH Trade Academy</strong><small>For A Better Indonesia</small></span>
+    </a>
+    <nav class="nav-links no-print">
+      <a href="#petunjuk">Petunjuk</a>
+      <a href="#mulai" class="btn btn-gold btn-sm" id="navStart">Mulai Pre-Test</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== SCREEN 1: LANDING ========== -->
+<main id="screen-intro">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <span class="chip">Pre-Test Kursus SCF</span>
+        <h1>Supply Chain Financing <em>Training Course</em></h1>
+        <p class="lead">Ukur pemahaman awal Anda sebelum kursus dimulai. Hasil pre-test digunakan trainer untuk menyesuaikan materi, bukan sebagai penilaian kelulusan.</p>
+        <div class="stats">
+          <div><b>10</b><span>Soal pilihan ganda</span></div>
+          <div><b>30</b><span>Menit pengerjaan</span></div>
+          <div><b>10</b><span>Modul kursus</span></div>
+        </div>
+      </div>
+
+      <form class="card form-card" id="startForm" novalidate>
+        <span id="mulai" class="anchor"></span>
+        <h2>Data Peserta</h2>
+        <p class="muted">Isi data berikut, lalu mulai pre-test.</p>
+        <label>Nama Lengkap
+          <input id="fName" type="text" autocomplete="name" placeholder="Contoh: Budi Santoso" required maxlength="80">
+        </label>
+        <label>Divisi
+          <input id="fDiv" type="text" placeholder="Contoh: Trade Finance Operations" required maxlength="80">
+        </label>
+        <label>Tanggal
+          <input id="fDate" type="date" required>
+        </label>
+        <p class="err" id="formErr" role="alert" hidden></p>
+        <button class="btn btn-navy btn-block" type="submit">Mulai Pre-Test <span aria-hidden="true">→</span></button>
+        <button class="btn btn-link btn-block" type="button" id="resumeBtn" hidden>Lanjutkan tes yang belum selesai</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="wrap section" id="petunjuk">
+    <h2 class="sec-title">Petunjuk Pengerjaan</h2>
+    <div class="grid3">
+      <article class="card tip"><span class="ico">1</span><h3>Satu jawaban terbaik</h3><p>Pilih satu jawaban yang paling tepat untuk setiap soal. Anda dapat mengubah jawaban sebelum waktu habis.</p></article>
+      <article class="card tip"><span class="ico">2</span><h3>Tanpa membuka materi</h3><p>Jawab sesuai pemahaman Anda saat ini. Tidak masalah bila belum yakin — itu tujuan pre-test.</p></article>
+      <article class="card tip"><span class="ico">3</span><h3>Waktu 30 menit</h3><p>Pengatur waktu berjalan otomatis. Saat habis, jawaban dikirim sendiri. Jawaban tersimpan bila halaman dimuat ulang.</p></article>
+    </div>
+  </section>
+</main>
+
+<!-- ========== SCREEN 2: EXAM ========== -->
+<main id="screen-exam" class="exam wrap" hidden>
+  <div class="exam-top card">
+    <div class="who"><strong id="eName"></strong><span id="eDiv" class="muted"></span></div>
+    <div class="timer" id="timer" role="timer" aria-live="off">30:00</div>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+  <div class="exam-grid">
+    <section class="card q-card" aria-live="polite">
+      <div class="q-meta"><span id="qNo" class="chip chip-navy"></span><button class="flag" id="flagBtn" type="button" aria-pressed="false">⚑ Tandai ragu-ragu</button></div>
+      <h2 id="qText" class="q-text"></h2>
+      <div id="opts" class="opts" role="radiogroup" aria-labelledby="qText"></div>
+      <div class="q-nav">
+        <button class="btn btn-ghost" id="prevBtn" type="button">← Sebelumnya</button>
+        <button class="btn btn-navy" id="nextBtn" type="button">Berikutnya →</button>
+        <button class="btn btn-gold" id="finishBtn" type="button" hidden>Selesai & Kirim</button>
+      </div>
+      <p class="hint muted no-touch">Pintasan: tombol <kbd>A</kbd>–<kbd>D</kbd> memilih jawaban, <kbd>←</kbd> <kbd>→</kbd> berpindah soal.</p>
+    </section>
+
+    <aside class="card nav-card">
+      <h3>Navigasi Soal</h3>
+      <div class="qgrid" id="qgrid"></div>
+      <ul class="legend muted">
+        <li><i class="dot d-ans"></i>Terjawab</li>
+        <li><i class="dot d-flag"></i>Ragu-ragu</li>
+        <li><i class="dot"></i>Belum</li>
+      </ul>
+      <p class="muted" id="answeredCount"></p>
+    </aside>
+  </div>
+</main>
+
+<!-- ========== SCREEN 3: RESULT ========== -->
+<main id="screen-result" class="wrap result" hidden>
+  <section class="card res-head">
+    <div class="ring" id="ring" style="--p:0"><div><b id="rScore">0</b><span>/ 10</span></div></div>
+    <div class="res-copy">
+      <span class="chip chip-gold" id="rLevel"></span>
+      <h2>Pre-Test selesai, <span id="rName"></span></h2>
+      <p class="muted" id="rMeta"></p>
+      <p id="rMsg"></p>
+      <div class="res-actions no-print">
+        <button class="btn btn-navy" id="printBtn" type="button">Cetak / Simpan PDF</button>
+        <button class="btn btn-ghost" id="csvBtn" type="button">Unduh CSV</button>
+        <button class="btn btn-link" id="againBtn" type="button">Peserta baru</button>
+      </div>
+      <p class="muted small" id="sentNote" hidden></p>
+    </div>
+  </section>
+
+  <section id="reviewWrap">
+    <h2 class="sec-title">Pembahasan Jawaban</h2>
+    <div id="review"></div>
+  </section>
+</main>
+
+<footer class="foot no-print">
+  <div class="wrap foot-in">
+    <span>© <span id="yr"></span> RH Trade Academy · For A Better Indonesia</span>
+    <span class="muted">Pre-Test Supply Chain Financing Training Course</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h3 id="mTitle">Kirim jawaban?</h3>
+    <p id="mBody"></p>
+    <div class="modal-act">
+      <button class="btn btn-ghost" id="mCancel" type="button">Kembali</button>
+      <button class="btn btn-gold" id="mOk" type="button">Ya, kirim</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Pengaturan platform — ubah sesuai kebutuhan
+window.CONFIG = {
+  BRAND: "RH Trade Academy",
+  TAGLINE: "For A Better Indonesia",
+  COURSE: "Supply Chain Financing Training Course",
+  DURATION_MINUTES: 30,
+  SHOW_ANSWERS: true,      // tampilkan kunci jawaban + penjelasan setelah selesai
+  // Opsional: URL Google Apps Script Web App untuk menerima hasil peserta (lihat README).
+  // Kosongkan ("") bila tidak dipakai.
+  SUBMIT_URL: ""
+};
+</script>
+<script>
+// Bank soal Pre-Test Kursus Supply Chain Financing (SCF)
+// answer = indeks opsi yang benar (0=a, 1=b, 2=c, 3=d)
+window.QUESTIONS = [
+  { module: 1, q: "Apa ciri utama yang membedakan Supply Chain Financing (SCF) dari pinjaman biasa kepada satu perusahaan?",
+    options: ["Bunganya selalu lebih rendah", "Pembiayaannya terikat pada ekosistem bisnis sebuah anchor (perusahaan besar) beserta supplier atau distributornya", "Tidak memerlukan dokumen apa pun", "Hanya dipakai untuk transaksi ekspor-impor"],
+    answer: 1, explanation: "SCF bersifat anchor-centric: pembiayaannya terikat pada ekosistem anchor, bukan pinjaman bilateral yang berdiri sendiri." },
+  { module: 2, q: "Cash Conversion Cycle (CCC) mengukur apa?",
+    options: ["Jumlah pelanggan aktif perusahaan", "Margin laba bersih per tahun", "Lama kas perusahaan tertahan, sejak membayar supplier sampai menerima pembayaran dari pelanggan", "Perbandingan utang dan modal"],
+    answer: 2, explanation: "CCC = DIO + DSO − DPO, yaitu berapa hari kas tertahan dalam siklus dagang." },
+  { module: 3, q: "Dalam perdagangan saat ini, SCF paling banyak dipakai pada cara pembayaran yang mana?",
+    options: ["Open account (barang dikirim dulu, dibayar kemudian sesuai term)", "Pembayaran tunai di muka (cash in advance)", "L/C atau SKBDN", "Barter barang"],
+    answer: 0, explanation: "SCF terutama bekerja pada open account, dipicu peristiwa rantai pasok seperti invoice yang disetujui." },
+  { module: "4 & 11", q: "Dalam program SCF, apa peran utama platform SCF?",
+    options: ["Menjamin pembayaran bila anchor gagal bayar", "Menggantikan peran bank sebagai pemberi dana", "Menentukan harga jual barang anchor", "Menghubungkan anchor, supplier atau distributor, dan bank untuk mengirim, menyetujui, dan mencairkan invoice secara digital"],
+    answer: 3, explanation: "Platform mengelola onboarding, invoice, approval, dan integrasi ERP; dana tetap dari bank." },
+  { module: 5, q: "Dalam SCF buyer-led (anchor sebagai pembeli), siapa yang menerima dana lebih awal dari bank?",
+    options: ["Anchor", "Supplier yang menjual barang kepada anchor", "Distributor", "Konsumen akhir"],
+    answer: 1, explanation: "Buyer-led: supplier dibayar lebih awal, anchor membayar pada jatuh tempo." },
+  { module: 6, q: "Dalam SCF seller-led (anchor sebagai penjual), misalnya distributor financing, siapa yang dibiayai bank?",
+    options: ["Distributor atau dealer yang membeli barang dari anchor", "Anchor sebagai pembeli bahan baku", "Supplier bahan baku anchor", "Pemerintah daerah"],
+    answer: 0, explanation: "Seller-led: bank membiayai pembelian distributor atau dealer dari anchor." },
+  { module: 7, q: "Mengapa supplier dalam program SCF buyer-led bisa memperoleh biaya dana lebih murah daripada pinjaman modal kerja sendiri?",
+    options: ["Karena bank tidak memungut bunga", "Karena risikonya dinilai dari kemampuan bayar anchor yang sudah menyetujui invoice", "Karena dijamin penuh oleh pemerintah", "Karena supplier tidak perlu menyerahkan invoice"],
+    answer: 1, explanation: "Harga SCF buyer-led mengikuti risiko anchor yang menyetujui invoice, bukan risiko supplier." },
+  { module: 8, q: "Manakah risiko yang paling perlu dicegah bank dalam program SCF?",
+    options: ["Perubahan cuaca", "Pergantian logo anchor", "Invoice fiktif atau invoice yang dibiayai dua kali (fraud)", "Kenaikan jumlah karyawan anchor"],
+    answer: 2, explanation: "Invoice fiktif dan pembiayaan ganda adalah risiko fraud utama; dicegah lewat konfirmasi invoice oleh anchor." },
+  { module: 9, q: "Dalam SCF buyer-led, setelah bank membayar supplier lebih awal, bagaimana kewajiban anchor kepada supplier itu umumnya tercatat di buku anchor?",
+    options: ["Langsung hilang dari pembukuan", "Berubah menjadi modal saham", "Dicatat sebagai pendapatan", "Tetap sebagai utang usaha yang dibayar anchor pada jatuh tempo"],
+    answer: 3, explanation: "Kewajiban anchor umumnya tetap utang usaha; pengalihan tagihan (cessie) mengganti kreditur, tidak menghapus utang." },
+  { module: 10, q: "Dokumen apa yang mengikat komitmen anchor dalam program SCF?",
+    options: ["Perjanjian kerja sama (SCF agreement) antara bank dan anchor", "Faktur pajak supplier", "Brosur produk bank", "Laporan keuangan tahunan anchor"],
+    answer: 0, explanation: "Komitmen anchor, termasuk konfirmasi invoice dan penanganan retur, diikat dalam perjanjian bank–anchor." }
+];
+</script>
+<script>
+(function () {
+  "use strict";
+  var Q = window.QUESTIONS, C = window.CONFIG, KEY = "rh_scf_pretest_v1";
+  var $ = function (id) { return document.getElementById(id); };
+  var LET = ["a", "b", "c", "d"];
+  var S = null, timerId = null;
+
+  var screens = { intro: $("screen-intro"), exam: $("screen-exam"), result: $("screen-result") };
+  function show(name) {
+    Object.keys(screens).forEach(function (k) { screens[k].hidden = k !== name; });
+    document.querySelector(".nav-links").hidden = name !== "intro";
+    window.scrollTo(0, 0);
+  }
+  function todayISO() {
+    var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+    return d.toISOString().slice(0, 10);
+  }
+  function fmtDate(iso) {
+    try { return new Date(iso + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" }); }
+    catch (e) { return iso; }
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+  function clear() { try { localStorage.removeItem(KEY); } catch (e) {} }
+
+  /* ---------- intro ---------- */
+  $("yr").textContent = new Date().getFullYear();
+  $("fDate").value = todayISO();
+
+  var saved = load();
+  if (saved && saved.status === "running" && saved.endAt > Date.now()) $("resumeBtn").hidden = false;
+  else if (saved && saved.status === "running") { S = saved; finish(true); }
+  else if (saved && saved.status === "done") { S = saved; renderResult(); show("result"); }
+
+  $("resumeBtn").onclick = function () { S = load(); startExam(); };
+  $("startForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var n = $("fName").value.trim(), d = $("fDiv").value.trim(), t = $("fDate").value, err = $("formErr");
+    if (!n || !d || !t) { err.textContent = "Mohon lengkapi nama, divisi, dan tanggal."; err.hidden = false; return; }
+    err.hidden = true;
+    S = { name: n, division: d, date: t, answers: Q.map(function () { return null; }), flags: Q.map(function () { return false; }),
+          idx: 0, endAt: Date.now() + C.DURATION_MINUTES * 60000, status: "running", startedAt: Date.now() };
+    save(); startExam();
+  });
+
+  /* ---------- exam ---------- */
+  function startExam() {
+    $("eName").textContent = S.name; $("eDiv").textContent = S.division;
+    buildGrid(); renderQ(); show("exam");
+    clearInterval(timerId); tick(); timerId = setInterval(tick, 500);
+  }
+  function tick() {
+    var left = Math.max(0, Math.round((S.endAt - Date.now()) / 1000));
+    var t = $("timer");
+    t.textContent = String(Math.floor(left / 60)).padStart(2, "0") + ":" + String(left % 60).padStart(2, "0");
+    t.classList.toggle("warn", left <= 60);
+    if (left <= 0) { clearInterval(timerId); finish(true); }
+  }
+  function buildGrid() {
+    var g = $("qgrid"); g.innerHTML = "";
+    Q.forEach(function (_, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "qbtn"; b.textContent = i + 1; b.setAttribute("aria-label", "Soal " + (i + 1));
+      b.onclick = function () { S.idx = i; save(); renderQ(); };
+      g.appendChild(b);
+    });
+  }
+  function renderQ() {
+    var i = S.idx, q = Q[i];
+    $("qNo").textContent = "Soal " + (i + 1) + " dari " + Q.length;
+    $("qText").textContent = q.q;
+    var box = $("opts"); box.innerHTML = "";
+    q.options.forEach(function (o, k) {
+      var l = document.createElement("label");
+      l.className = "opt" + (S.answers[i] === k ? " sel" : "");
+      var r = document.createElement("input");
+      r.type = "radio"; r.name = "q"; r.value = k; r.checked = S.answers[i] === k;
+      r.onchange = function () { choose(k); };
+      var key = document.createElement("span"); key.className = "k"; key.textContent = LET[k];
+      var tx = document.createElement("span"); tx.textContent = o;
+      l.appendChild(r); l.appendChild(key); l.appendChild(tx); box.appendChild(l);
+    });
+    var f = $("flagBtn"); f.setAttribute("aria-pressed", S.flags[i]);
+    f.textContent = S.flags[i] ? "⚑ Ditandai ragu-ragu" : "⚑ Tandai ragu-ragu";
+    $("prevBtn").disabled = i === 0;
+    var last = i === Q.length - 1;
+    $("nextBtn").hidden = last; $("finishBtn").hidden = !last;
+    refreshMeta();
+  }
+  function refreshMeta() {
+    var n = S.answers.filter(function (a) { return a !== null; }).length;
+    $("bar").style.width = (n / Q.length * 100) + "%";
+    $("answeredCount").textContent = n + " dari " + Q.length + " soal terjawab";
+    Array.prototype.forEach.call($("qgrid").children, function (b, i) {
+      b.className = "qbtn" + (S.answers[i] !== null ? " ans" : "") + (S.flags[i] ? " flg" : "") + (i === S.idx ? " cur" : "");
+    });
+  }
+  function choose(k) {
+    S.answers[S.idx] = k; save();
+    Array.prototype.forEach.call($("opts").children, function (el, j) { el.classList.toggle("sel", j === k); });
+    refreshMeta();
+  }
+  $("flagBtn").onclick = function () { S.flags[S.idx] = !S.flags[S.idx]; save(); renderQ(); };
+  $("prevBtn").onclick = function () { if (S.idx > 0) { S.idx--; save(); renderQ(); } };
+  $("nextBtn").onclick = function () { if (S.idx < Q.length - 1) { S.idx++; save(); renderQ(); } };
+  $("finishBtn").onclick = confirmFinish;
+  document.addEventListener("keydown", function (e) {
+    if (screens.exam.hidden || !$("modal").hidden || /INPUT|TEXTAREA/.test(e.target.tagName) && e.target.type !== "radio") return;
+    var k = e.key.toLowerCase(), j = LET.indexOf(k);
+    if (j > -1 && j < Q[S.idx].options.length) { choose(j); renderQ(); }
+    else if (e.target.type !== "radio" && e.key === "ArrowRight") $("nextBtn").click();
+    else if (e.target.type !== "radio" && e.key === "ArrowLeft") $("prevBtn").click();
+  });
+
+  function confirmFinish() {
+    var un = S.answers.reduce(function (a, v, i) { return v === null ? a.concat(i + 1) : a; }, []);
+    $("mBody").textContent = un.length
+      ? "Masih ada " + un.length + " soal belum dijawab (nomor " + un.join(", ") + "). Anda tetap dapat mengirim sekarang atau kembali untuk melengkapinya."
+      : "Semua soal sudah terjawab. Setelah dikirim, jawaban tidak dapat diubah.";
+    $("modal").hidden = false; $("mOk").focus();
+  }
+  $("mCancel").onclick = function () { $("modal").hidden = true; };
+  $("mOk").onclick = function () { $("modal").hidden = true; finish(false); };
+
+  /* ---------- finish & result ---------- */
+  function score() { return S.answers.reduce(function (n, a, i) { return n + (a === Q[i].answer ? 1 : 0); }, 0); }
+  function finish(auto) {
+    clearInterval(timerId);
+    S.status = "done"; S.finishedAt = Date.now(); S.score = score(); S.auto = !!auto; save();
+    renderResult(); show("result"); submitRemote();
+  }
+  function level(s) {
+    if (s >= 8) return ["Pemahaman Awal: Kuat", "Anda sudah memiliki dasar SCF yang baik. Kursus akan memperdalam aspek praktik dan mitigasi risiko."];
+    if (s >= 5) return ["Pemahaman Awal: Cukup", "Dasar-dasar SCF sudah cukup dikenal. Perhatikan topik yang masih keliru pada pembahasan di bawah."];
+    return ["Pemahaman Awal: Perlu Diperkuat", "Tidak masalah — pre-test ini memang untuk mengetahui titik awal. Kursus akan membangun konsepnya dari dasar."];
+  }
+  function renderResult() {
+    var s = S.score != null ? S.score : score(), lv = level(s);
+    $("rScore").textContent = s; $("ring").style.setProperty("--p", s * 10);
+    $("rLevel").textContent = lv[0]; $("rMsg").textContent = lv[1];
+    $("rName").textContent = S.name;
+    var dur = Math.min(S.finishedAt || Date.now(), S.endAt) - S.startedAt, m = Math.floor(dur / 60000), sc = Math.floor(dur / 1000) % 60;
+    $("rMeta").textContent = S.division + " · " + fmtDate(S.date) + " · Waktu pengerjaan " + m + " mnt " + sc + " dtk" + (S.auto ? " (waktu habis)" : "");
+    var wrap = $("review"); wrap.innerHTML = "";
+    $("reviewWrap").hidden = !C.SHOW_ANSWERS;
+    if (!C.SHOW_ANSWERS) return;
+    Q.forEach(function (q, i) {
+      var a = S.answers[i], ok = a === q.answer;
+      var card = document.createElement("article"); card.className = "card rev";
+      var h = document.createElement("div"); h.className = "rev-h";
+      var t = document.createElement("h3"); t.textContent = (i + 1) + ". " + q.q;
+      var b = document.createElement("span"); b.className = "badge " + (a === null ? "skip" : ok ? "ok" : "no");
+      b.textContent = a === null ? "Tidak dijawab" : ok ? "Benar" : "Kurang tepat";
+      h.appendChild(t); h.appendChild(b); card.appendChild(h);
+      var ul = document.createElement("ul");
+      q.options.forEach(function (o, k) {
+        var li = document.createElement("li");
+        if (k === q.answer) li.className = "correct"; else if (k === a) li.className = "wrong";
+        var lt = document.createElement("b"); lt.textContent = LET[k] + ".";
+        var tx = document.createElement("span"); tx.textContent = o;
+        li.appendChild(lt); li.appendChild(tx);
+        if (k === q.answer || k === a) { var em = document.createElement("em"); em.textContent = k === q.answer ? "✓ Jawaban benar" : "Jawaban Anda"; li.appendChild(em); }
+        ul.appendChild(li);
+      });
+      card.appendChild(ul);
+      var w = document.createElement("p"); w.className = "why";
+      w.textContent = q.explanation;
+      var sm = document.createElement("small"); sm.textContent = "Dibahas di Modul " + q.module;
+      w.appendChild(sm); card.appendChild(w); wrap.appendChild(card);
+    });
+  }
+
+  $("printBtn").onclick = function () { window.print(); };
+  $("againBtn").onclick = function () {
+    if (!confirm("Mulai sesi peserta baru? Data sesi ini akan dihapus dari perangkat.")) return;
+    clear(); location.reload();
+  };
+  function csvCell(v) { v = String(v == null ? "" : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; }
+  $("csvBtn").onclick = function () {
+    var head = ["Nama", "Divisi", "Tanggal", "Skor", "Dari"].concat(Q.map(function (_, i) { return "S" + (i + 1); }));
+    var row = [S.name, S.division, S.date, S.score, Q.length].concat(S.answers.map(function (a) { return a === null ? "-" : LET[a]; }));
+    var csv = "﻿" + head.map(csvCell).join(",") + "\r\n" + row.map(csvCell).join(",");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = "pretest-scf-" + S.name.replace(/[^\w]+/g, "_") + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+
+  function submitRemote() {
+    if (!C.SUBMIT_URL) return;
+    var p = { name: S.name, division: S.division, date: S.date, score: S.score, total: Q.length,
+              answers: S.answers.map(function (a) { return a === null ? "-" : LET[a]; }).join(""), autoSubmitted: !!S.auto };
+    var n = $("sentNote"); n.hidden = false; n.textContent = "Mengirim hasil ke trainer…";
+    fetch(C.SUBMIT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(p) })
+      .then(function () { n.textContent = "Hasil Anda telah dikirim ke trainer."; })
+      .catch(function () { n.textContent = "Hasil belum terkirim. Silakan unduh CSV dan kirim ke trainer."; });
+  }
+})();
+</script>
+</body>
+</html>
